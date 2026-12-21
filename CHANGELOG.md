@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.6.1](https://github.com/grzegorzfranus/ansible-role-os-customize/compare/v2.6.0...v2.6.1) (2026-12-21)
+
+
+### Dependencies
+
+* **deps:** bump raven-actions/actionlint from 2.2.0 to 2.3.0 in the minor-and-patch group ([#60](https://github.com/grzegorzfranus/ansible-role-os-customize/issues/60)) ([e2c9149](https://github.com/grzegorzfranus/ansible-role-os-customize/commit/e2c9149e62822b9681fe77462a035d853c52117e))
+
 ## [2.6.0](https://github.com/grzegorzfranus/ansible-role-os-customize/compare/v2.5.0...v2.6.0) (2026-11-20)
 
 
